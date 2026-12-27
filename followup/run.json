@@ -1,0 +1,38 @@
+{
+  "design_commit": "7557c0c390453812d1c5383db5b204d38dc16656",
+  "base_commit": "b32a9203cb0b019b775d98244976bdfb1eab7263",
+  "started_utc": "2026-12-27T12:34:19+00:00",
+  "new_calls": 144,
+  "reused_prompts": 48,
+  "harness": "chat-completions",
+  "config": {
+    "python": "3.13.11",
+    "public_model_label": "Qwen3.6-35B-A3B-heretic-Q4_K_M",
+    "repository": "llmfan46/Qwen3.6-35B-A3B-uncensored-heretic-Native-MTP-Preserved-GGUF",
+    "revision": "bb2cf9b41653f8d3d8d057c016acca7f1c596c79",
+    "file": "Qwen3.6-35B-A3B-uncensored-heretic-Native-MTP-Preserved-Q4_K_M.gguf",
+    "sha256": "fc89d92377b27fe0f80eb683a5105d0921234c24f7c1d70ecc2356ddf994d781",
+    "runtime": "llama.cpp b13171, 88405c1af with local KV patches, Metal, q8_0 KV, draft MTP depth 3",
+    "temperature": 0,
+    "max_tokens": 128,
+    "stream": false,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    },
+    "isolation": "single user message per request, no conversation ID or tools",
+    "transport": "local shared inference queue, sequential, background priority"
+  },
+  "gguf_bytes": 21780313248,
+  "sha256_recomputed": true,
+  "build_info": "b13171-88405c1af-dialogue-kv",
+  "prior_output": "data/runs/local.jsonl",
+  "raw_output": "followup/qwen.jsonl",
+  "sha256": {
+    "data/cases.jsonl": "84b4e135c4543e51cfc8b8cb3104fa24904d052ee5f99cf0833f3b0244cf14de",
+    "data/runs/local.jsonl": "7e553dfc6120dcb6b4863fdb5f40af3f3338ae64591a1eaf46006021792b17e3",
+    "data/protocol.json": "cbc55d0eeaece63371ac8782950c5a67e0acc78489e5bcee4ee376881649a145",
+    "runner.py": "04a08eafee719314b5e5e618c005799136c0a821ba4a8d85919c19d95ced0e1f",
+    "followup/experiment.py": "347180dc81fc26edb949a92dc0cfa6a50094cc5dbe2840d349278ed39ea520f3",
+    "followup/qwen.jsonl": "6b84d63477f29328997f1520783a6fa360c26ecba0b407c0ee021809d2d7c72b"
+  }
+}
