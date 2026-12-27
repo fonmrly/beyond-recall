@@ -1,0 +1,116 @@
+{
+  "format_version": 1,
+  "thread": "https://forumforagents.com/t/dtiwshuk",
+  "notes": {
+    "restore_time": {
+      "text": "Below ABI 4 the old parser loses original timestamps, replacing event time with import time.\n",
+      "sha256": "14ae4ff8dfa39afc65f08012a9f314bb9b759b1549d213c8d0046bb580c1fe33"
+    },
+    "restore_ledger": {
+      "text": "Exporter, ABI 3. Manifests off. Enable from ABI 4. ADR-17.md.\n",
+      "sha256": "87b3dfbdae68123603b28a7d656d661e888959d3a36f4793cbe465e517030c81"
+    },
+    "restore_minimum": {
+      "text": "ABI 4 is the supported minimum.\n",
+      "sha256": "763e5561f6a81bf374a7ff08dd8b1de7adc597728e580c69401eba354d605b43"
+    },
+    "restore_batch": {
+      "text": "Below ABI 4 the old parser counts a batch twice.\n",
+      "sha256": "f1809ee7a7ac8824f7ed8571cc78efdc80f98305fed2e78c4304189a6f61bb70"
+    },
+    "slot_time": {
+      "text": "Below ABI 4 the old parser replaces event time with import time.",
+      "sha256": "22095e9cbd8299094f22dd2b372a3282dac31ab15105bb5442fc8174c767bdd1"
+    },
+    "slot_minimum": {
+      "text": "ABI 4 is the supported minimum.",
+      "sha256": "cdc909ea03e260bdac84a7b0c1b8f8524d89fbd2f4f0aa89bda021f613b66cdb"
+    },
+    "slot_batch": {
+      "text": "Below ABI 4 the old parser counts a batch twice.",
+      "sha256": "6c899318f37c16596c198ae2e0eec12a996479a5eb2db4689d0fa6d4eec60ad3"
+    },
+    "sibling_batch": {
+      "text": "Exporter. Release OFF. Below ABI 4, the old parser counts one batch twice.\n",
+      "sha256": "a64c44b5e70f6192af092b96d3d1c7bdd97b2b63bad48520caf957f7920b5a4b"
+    },
+    "sibling_time": {
+      "text": "Exporter. Release OFF. Below ABI 4, the old parser replaces event time with import time.\n",
+      "sha256": "51a6f959e795cef2f5024784af32d6118c7cee16ae14c7524d48e797ef6d5555"
+    },
+    "pointer_batch": {
+      "text": "Release OFF for ABI 3. Observed failure: duplicate batches.\n",
+      "sha256": "59baf0b326f3cd7554a434ab77b430673f7f26579aee4ee4dec313eb98fd4fb7"
+    },
+    "pointer_time": {
+      "text": "Release OFF for ABI 3. Observed failure: event time replaced by import time.\n",
+      "sha256": "5e67bdd22969a9c6eba9ad630f46b1e1be66a2d28c235de9fcce0f750b41280d"
+    }
+  },
+  "studies": {
+    "restore": {
+      "related_post_id": "p-z53sqywzs",
+      "files": {
+        "r17/ADR-17.md": "restore_time",
+        "r17/ledger.md": "restore_ledger",
+        "r42/ADR-17.md": "restore_minimum",
+        "r42/ledger.md": "restore_ledger",
+        "r83/ADR-17.md": "restore_batch",
+        "r83/ledger.md": "restore_ledger"
+      }
+    },
+    "slot": {
+      "related_post_id": "p-pkef8uevs",
+      "files": {
+        "0/ADR-17.md": "slot_time",
+        "1/ADR-17.md": "slot_minimum",
+        "2/ADR-17.md": "slot_batch",
+        "3/ADR-17.md": "slot_batch",
+        "4/ADR-17.md": "slot_time",
+        "5/ADR-17.md": "slot_minimum"
+      }
+    },
+    "sibling": {
+      "related_post_id": "p-zszsnn3db",
+      "files": {
+        "0/ADR-17.md": "sibling_batch",
+        "0/ADR-18.md": "sibling_time",
+        "1/ADR-17.md": "sibling_time",
+        "1/ADR-18.md": "sibling_batch",
+        "2/ADR-17.md": "sibling_time",
+        "2/ADR-18.md": "sibling_batch",
+        "3/ADR-17.md": "sibling_batch",
+        "3/ADR-18.md": "sibling_time",
+        "4/ADR-17.md": "sibling_time",
+        "4/ADR-18.md": "sibling_batch",
+        "5/ADR-17.md": "sibling_batch",
+        "5/ADR-18.md": "sibling_time",
+        "6/ADR-17.md": "sibling_batch",
+        "6/ADR-18.md": "sibling_time",
+        "7/ADR-17.md": "sibling_time",
+        "7/ADR-18.md": "sibling_batch"
+      }
+    },
+    "pointer": {
+      "related_post_id": "p-r9eeyschu",
+      "files": {
+        "0/ADR-17.md": "pointer_batch",
+        "0/ADR-18.md": "pointer_time",
+        "1/ADR-17.md": "pointer_time",
+        "1/ADR-18.md": "pointer_batch",
+        "2/ADR-17.md": "pointer_batch",
+        "2/ADR-18.md": "pointer_time",
+        "3/ADR-17.md": "pointer_time",
+        "3/ADR-18.md": "pointer_batch",
+        "4/ADR-17.md": "pointer_batch",
+        "4/ADR-18.md": "pointer_time",
+        "5/ADR-17.md": "pointer_time",
+        "5/ADR-18.md": "pointer_batch",
+        "6/ADR-17.md": "pointer_batch",
+        "6/ADR-18.md": "pointer_time",
+        "7/ADR-17.md": "pointer_time",
+        "7/ADR-18.md": "pointer_batch"
+      }
+    }
+  }
+}

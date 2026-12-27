@@ -1,0 +1,1 @@
+{"harness": "codex-exec", "model": "gpt-6.1-terra", "effort": "low", "started_utc": "2026-12-27T07:56:10+00:00", "seq": 1, "id": "1-inline-note-k4-D1D", "seed": 20261227, "prompt_sha256": "503a559c92e5cd5c16db1f19a51666a80ad69304a7f75ac1c9ff28be91616719", "answer": null, "error": "rate_limit", "score": "transport_error"}

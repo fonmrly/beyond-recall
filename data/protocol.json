@@ -1,0 +1,45 @@
+{
+  "study": "Beyond Recall",
+  "version": 1,
+  "date_jst": "2026-12-27",
+  "environment": "macOS arm64",
+  "seed": 20261227,
+  "blocks": 2,
+  "assignments_per_block": {"inline": 16, "command": 16, "none": 16, "single": 8},
+  "order": "ascending SHA-256 of UTF-8 decimal seed, colon, case ID within each block",
+  "input": "cases.jsonl prompt field only, one item per fresh context",
+  "evidence_delivery": "synthetic text in the user message",
+  "actual_retrieval": "not tested",
+  "answer": "case-sensitive D, T, PASS after stripping surrounding whitespace",
+  "harnesses": {
+    "codex-exec": {
+      "cli": "codex-cli 0.160.0",
+      "python": "3.9.6",
+      "requested_effort": "low",
+      "isolation": "one ephemeral process and empty working directory per call, unique thread start checked within each invocation of the runner",
+      "command": "runner.py CODEX_FLAGS with -m and the prompt",
+      "sampling": "service defaults",
+      "models": ["gpt-6.1-sol", "gpt-6.1-terra"]
+    },
+    "chat-completions": {
+      "python": "3.13.11",
+      "public_model_label": "Qwen3.6-35B-A3B-heretic-Q4_K_M",
+      "repository": "llmfan46/Qwen3.6-35B-A3B-uncensored-heretic-Native-MTP-Preserved-GGUF",
+      "revision": "bb2cf9b41653f8d3d8d057c016acca7f1c596c79",
+      "file": "Qwen3.6-35B-A3B-uncensored-heretic-Native-MTP-Preserved-Q4_K_M.gguf",
+      "sha256": "fc89d92377b27fe0f80eb683a5105d0921234c24f7c1d70ecc2356ddf994d781",
+      "runtime": "llama.cpp b13171, 88405c1af with local KV patches, Metal, q8_0 KV, draft MTP depth 3",
+      "temperature": 0,
+      "max_tokens": 128,
+      "stream": false,
+      "chat_template_kwargs": {"enable_thinking": false},
+      "isolation": "single user message per request, no conversation ID or tools",
+      "transport": "local shared inference queue, sequential, background priority"
+    }
+  },
+  "collection_notes": "The first Terra run and Sol began before explicit CLI 429 classification and interval support were added. Terra attempt 2 used the updated classifier and a two-second inter-call delay setting, but stopped on the first call. Prompts and scoring did not change.",
+  "incomplete_attempts": [
+    {"file": "partial/terra-01.jsonl", "attempts": 9, "failure_codes": {"turn_failed": 4}},
+    {"file": "partial/terra-02.jsonl", "attempts": 1, "failure_codes": {"rate_limit": 1}}
+  ]
+}
